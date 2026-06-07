@@ -22,7 +22,7 @@ export function activate(context: vscode.ExtensionContext): void {
       const editor = vscode.window.activeTextEditor;
       if (!editor) {
         void vscode.window.showInformationMessage(
-          vscode.l10n.t('Open a file before sending a code reference to Pi Terminal Bridge.'),
+          vscode.l10n.t('Open a file before sending a code reference to pi-tui-bar.'),
         );
         return;
       }
@@ -37,7 +37,7 @@ export function activate(context: vscode.ExtensionContext): void {
       const editor = vscode.window.activeTextEditor;
       if (!editor) {
         void vscode.window.showInformationMessage(
-          vscode.l10n.t('Select code before sending it to Pi Terminal Bridge.'),
+          vscode.l10n.t('Select code before sending it to pi-tui-bar.'),
         );
         return;
       }
@@ -45,7 +45,7 @@ export function activate(context: vscode.ExtensionContext): void {
       const selection = editor.selection;
       if (selection.isEmpty) {
         void vscode.window.showInformationMessage(
-          vscode.l10n.t('Select code before sending it to Pi Terminal Bridge.'),
+          vscode.l10n.t('Select code before sending it to pi-tui-bar.'),
         );
         return;
       }

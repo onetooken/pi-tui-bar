@@ -1,13 +1,13 @@
 {
-  "name": "pi-terminal-bridge",
+  "name": "pi-tui-bar",
   "displayName": "%extension.displayName%",
   "description": "%extension.description%",
   "version": "0.0.1",
   "repository": {
     "type": "git",
-    "url": "https://github.com/onetooken/pi-terminal-bridge.git"
+    "url": "https://github.com/onetooken/pi-tui-bar.git"
   },
-  "publisher": "local",
+  "publisher": "onetoken",
   "engines": {
     "vscode": "^1.90.0"
   },

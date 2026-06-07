@@ -1,9 +1,9 @@
 {
-  "extension.displayName": "Pi Terminal Bridge",
+  "extension.displayName": "pi-tui-bar",
   "extension.description": "Bridge VS Code code context to a dedicated Pi terminal.",
-  "commands.open.title": "Pi Terminal Bridge: Open",
-  "commands.sendReference.title": "Pi Terminal Bridge: Send Code Reference",
-  "commands.sendSelection.title": "Pi Terminal Bridge: Send Selected Code",
-  "configuration.title": "Pi Terminal Bridge",
+  "commands.open.title": "pi-tui-bar: Open",
+  "commands.sendReference.title": "pi-tui-bar: Send Code Reference",
+  "commands.sendSelection.title": "pi-tui-bar: Send Selected Code",
+  "configuration.title": "pi-tui-bar",
   "configuration.command.description": "Command sent to the new Pi terminal after it opens."
 }
